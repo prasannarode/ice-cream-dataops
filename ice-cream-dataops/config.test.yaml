@@ -26,6 +26,9 @@ variables:
         icapi_trigger_client_secret: ${ICAPI_EXTRACTORS_CLIENT_SECRET}
         icapi_extractors_client_id: ${ICAPI_EXTRACTORS_CLIENT_ID}
         icapi_extractors_client_secret: ${ICAPI_EXTRACTORS_CLIENT_SECRET}
+        location_name: Bengaluru
+        source_name: Ice Cream Factory 22
+        scheduleHourly: 22 0 * * *
 
       use_cases:
         oee:
