@@ -5,7 +5,7 @@ workflowDefinition:
     - externalId: create_asset_hierarchy_task
       type: transformation
       parameters:
-        function:
+        transformation:
           externalId: create_asset_hierarchy
           concurrencyPolicy: fail
       retries: 3
@@ -14,7 +14,7 @@ workflowDefinition:
     - externalId: contextualize_ts_assets_task
       type: transformation
       parameters:
-        function:
+        transformation:
           externalId: contextualize_ts_assets
           concurrencyPolicy: fail
       retries: 3
